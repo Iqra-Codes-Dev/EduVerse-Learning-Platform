@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>EduVerse website</title>
+</head>
+
+<body>
+  <header>
+  <nav>
+    <div class="logo">EduVerse</div>
+
+    <ul>
+      <li><a href="" class="active">Home</a></li>
+      <li><a href="">All Books</a></li>
+      <li><a href="">Categories</a></li>
+
+      <li class="list">
+        <a href="">My Library &#9662;</a>
+        <ul class="list-cont">
+          <li><a href="">Downloaded Books</a></li>
+          <li><a href="">Wishlist</a></li>
+          <li><a href="">Purchase History</a></li>
+          <li><a href="">Account Settings</a></li>
+        </ul>
+      </li>
+
+      <li><a href="">Contact</a></li>
+    </ul>
+
+
+      <!-- <div class="right-side">
+        <button class="s2">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div class="icons">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <i class="fa-solid fa-person"></i>
+        </div>
+      </div> -->
+
+    </nav>
+  </header> 
+
+  <!------------------------------------------ section 1---------- ------------------------ -->
+  <section class="left">
+  <div class="left-1">
+    <h1>Explore Knowledge Anywhere</h1>
+    <p>Get Your Favorite E-Books & Digital Courses</p>
+    <div class="search-bar">
+      <input type="text" placeholder="Search for books, courses, authors...">
+      <button class="submit-btn"><i class="fa-solid fa-magnifying-glass" ></i></button>
+    </div>
+  </div>
+
+  <div class="right">
+    <img src="https://cdni.iconscout.com/illustration/premium/thumb/digital-library-illustration-svg-download-png-4039733.png" alt="Digital books illustration">
+  </div>
+</section>
+<script>
+const leftSection = document.querySelector('.left');
+
+let posX = 0;
+let posY = 0;
+let directionX = 0.9;
+let directionY = 0.09; 
+
+function animateBG() {
+    posX += directionX;
+    posY += directionY;
+
+    // reverse direction if limits reached
+    if(posX > 20 || posX < -20) directionX *= -1;
+    if(posY > 10 || posY < -10) directionY *= -1;
+
+    leftSection.style.backgroundPosition = `${50 + posX}% ${50 + posY}%`;
+
+    requestAnimationFrame(animateBG);
+}
+
+animateBG();
+</script>
+  <!-- <-------------------------------------- section 2---------------------------- --> 
+ <section class="section-card">
+  <div class="card">
+    <div class="icon">
+      <i class="fa-solid fa-book-open-reader"></i>
+    </div>
+    <h1>Vast E-Book Library</h1>
+    <h4>Thousands  courses available</h4>
+  </div>
+
+  <div class="card">
+    <div class="icon">
+      <i class="fa-solid fa-lock"></i>
+    </div>
+    <h1>Secure Payment</h1>
+    <h4>100% safe & trusted checkout</h4>
+  </div>
+
+  <div class="card">
+    <div class="icon">
+      <i class="fa-solid fa-clock-rotate-left"></i>
+    </div>
+    <h1>Easy Returns</h1>
+    <h4>Refunds  exchanges simplified</h4>
+  </div>
+
+  <div class="card">
+    <div class="icon">
+      <i class="fa-solid fa-headset"></i>
+    </div>
+    <h1>24/7 Support</h1>
+    <h4>Assistance anytime you need</h4>
+  </div>
+</section>
+  <!-- <--------------------------- section 3------------------------------------- > -->
+  <div class="container">
+  <div class="lefts">
+    <h2>Our Digital  Products</h2>
+  </div>
+  <div class="rights">
+    <button class="all">All Products</button>
+    <button>E-Books</button>
+    <button>Courses</button>
+    <button>Audio Books</button>
+    <button>Software</button>
+  </div>
+</div>
+  <!-------------------------------- section 4 ------------------------------- -->
+   <section>
+
+  <div class="caps-30">
+    <!-- Row 1 -->
+    <div class="caps-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpBwtz4EEULCWYpw78AyTpwKuZIK8iuB8bKg&s" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2>Learn JavaScript</h2>
+        <p>Master modern JavaScript with interactive exercises.</p>
+        <h4>$14.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://www.udacity.com/blog/wp-content/uploads/2020/12/Python-Tutorial_Blog-scaled.jpeg" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2>Python </h2>
+        <p>Step-by-step guide to Python Master modern programming.</p>
+        <h4>$12.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://enozom.com/wp-content/uploads/2024/04/mobile-app-design-fundamentals-the-difference-between-UI-and-UX-930x620.webp" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2> UI/UX Design</h2>
+        <p>Comprehensive guide to designing user-friendly apps.</p>
+        <h4>$19.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://s44783.pcdn.co/in/wp-content/uploads/sites/3/2022/03/What-are-the-different-types-of-Digital-Marketing-1.jpg.optimal.jpg" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2>Digital Marketing</h2>
+        <p>Learn SEO, social media, and online marketing strategies.</p>
+        <h4>$16.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+  </div>
+<br>
+  <div class="caps-30">
+    <!-- Row 2 -->
+    <div class="caps-4">
+      <img src="https://i.ytimg.com/vi/znZQFzoV3CM/sddefault.jpg" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2>Advanced React</h2>
+        <p>Deep dive into React and Master modern and build complex apps.</p>
+        <h4>$24.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://shotkit.com/wp-content/uploads/2023/03/released-photoshop-elements.jpg" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2> Learn Photoshop Basics</h2>
+        <p>Learn to create Master modern and stunning designs with Photoshop.</p>
+        <h4>$18.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQooXHtLcFaUzwRSJUfY38rIL0vxiEIBfYDA&s" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2>Excel for Data Analysis</h2>
+        <p>Analyze and  Master modern and visualize data with Excel efficiently.</p>
+        <h4>$15.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i> Download Now
+        </button>
+      </div>
+    </div>
+
+    <div class="caps-4">
+      <img src="https://www.trentonsystems.com/hs-fs/hubfs/Machine_Learning%20.jpeg?width=8082&name=Machine_Learning%20.jpeg" alt="E-Book Cover">
+      <div class="caps-5">
+        <h2> Learn Machine Learning</h2>
+        <p>Introduction to ML concepts and  Master modern and real-world projects.</p>
+        <h4>$29.99</h4>
+        <button class="caps-6">
+          <i class="fa-solid fa-download"></i>  Download Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+</section>
+ <!-- -----------------------------section 5--------------------------------   -->
+   <section class="off">
+    <div class="cards">
+      <img src="assests/images/images 1.jpg" class="t3">
+      <div class="infor orange">
+        <div class="info green">
+          <h3>JavaScript</h3>
+          <h4>20% OFF</h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards">
+      <img src="assests/images/4.jpeg" class="t2">
+      <div class="infor green">
+        <div class="info gray">
+          <h3>Python</h3>
+          <h4>Free Sample</h4>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <br><br><br><br><br><br><br><br><br><br> 
+ 
+
+    <!---------------------------------------- section 8------------------- -->
+   <section class="left0">
+  <div class="left-2">
+    <h1>Master JavaScript</h1>
+    <h2>in Our Store</h2>
+    <p>Get the complete guide to modern JavaScript with interactive exercises and examples. Perfect for beginners and advanced learners.</p>
+    <div>
+      <button class="submi-btn">Download Now</button>
+    </div>
+  </div>
+
+  <div class="image1">
+   
+  <img src="assests/images/download (13).png" alt="JavaScript Ebook Cover">
+  </div>
+</section>
+    <!------------------------------------- section 9----------------------------------- -->
+    <section class="alt-1">
+  <h1>Bestselling Ebooks</h1>
+  <p>Explore our top-rated digital guides and ebooks carefully selected to enhance your learning experience.</p>
+</section>
+    <!------------------------------ section 10--------------------------- ---------->
+    <div class="round">
+  <div class="round1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpBwtz4EEULCWYpw78AyTpwKuZIK8iuB8bKg&s" alt="JavaScript Ebook">
+    <div class="round1-content">
+      <h1>Master <br> JavaScript</h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$14.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+
+  <div class="round1">
+    <img src="https://www.udacity.com/blog/wp-content/uploads/2020/12/Python-Tutorial_Blog-scaled.jpeg" alt="Python Ebook">
+    <div class="round1-content">
+      <h1>Learn<br>Python </h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$12.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+
+  <div class="round1">
+    <img src="https://enozom.com/wp-content/uploads/2024/04/mobile-app-design-fundamentals-the-difference-between-UI-and-UX-930x620.webp" alt="UI/UX Ebook">
+    <div class="round1-content">
+      <h1>UI/UX <br> Design</h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$18.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+</div>
+
+<br><br><br>
+
+<div class="round">
+  <div class="round1">
+    <img src="https://www.udacity.com/blog/wp-content/uploads/2020/12/Python-Tutorial_Blog-scaled.jpeg" alt="React Ebook">
+    <div class="round1-content">
+      <h1>React <br> Guide</h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$16.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+
+  <div class="round1">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Python Advanced Ebook">
+    <div class="round1-content">
+      <h1>Python <br> Advanced</h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$19.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+
+  <div class="round1">
+    <img src="https://www.trentonsystems.com/hs-fs/hubfs/Machine_Learning%20.jpeg?width=8082&name=Machine_Learning%20.jpeg" alt="JavaScript Advanced Ebook">
+    <div class="round1-content">
+      <h1>JavaScript <br> Advanced</h1>
+      <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>$21.99</p>
+      <button>
+        <i class="fa-solid fa-download"></i>
+        &nbsp;&nbsp;Download</button>
+    </div>
+  </div>
+</div>
+    <br><br> 
+    <!-- ---------------------------------------section 12------------------------------ -->
+     <section class="shift1">
+  <div class="card3">
+    <div class="icon">
+      <i class="fa-solid fa-user-check"></i>
+    </div>
+    <h3>Satisfied <br> Readers</h3>
+    <p>1963</p>
+  </div>
+
+  <div class="card3">
+    <div class="icon">
+      <i class="fa-solid fa-star"></i>
+    </div>
+    <h3>Positive <br> Reviews</h3>
+    <p>99%</p>
+  </div>
+
+  <div class="card3">
+    <div class="icon">
+      <i class="fa-solid fa-certificate"></i>
+    </div>
+    <h3>Top Rated <br> Ebooks</h3>
+    <p>33</p>
+  </div>
+
+  <div class="card3">
+    <div class="icon">
+      <i class="fa-solid fa-book"></i>
+    </div>
+    <h3>Available <br> Titles</h3>
+    <p>789</p>
+  </div>
+</section>
+    <!-- --------------------------------section 13-------------------------------- -->
+    <div class="container-1">
+  <div class="lefts-4">
+    <h2>What Our Readers Say</h2>
+    <h1>Client Testimonials</h1>
+  </div>
+  <div class="rights-1">
+    <button class="rig"><i class="fa-solid fa-arrow-left"></i></button>
+    <button class="rig"><i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</div>
+    <!---------------------------- section 14------------------------ -->
+   <div class="card9">
+  <div class="card8">
+    <span>"I absolutely love these ebooks! They are detailed, easy to read, and packed with knowledge."</span>
+    <div class="card-body">
+      <img src="https://themewagon.github.io/fruitables/img/testimonial-1.jpg" alt="Client Photo">
+      <div class="content">
+        <p>Sarah Johnson</p>
+        <p>Writer & Blogger</p>
+        <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      </div>
+      <div class="icon"><i class="fa-solid fa-quote-right"></i></div>
+    </div>
+  </div>
+
+  <div class="card8">
+    <span>"A must-have collection for anyone looking to expand their skills. Excellent content and presentation."</span>
+    <div class="card-body">
+      <img src="https://themewagon.github.io/fruitables/img/testimonial-1.jpg" alt="Client Photo">
+      <div class="content">
+        <p>Mark Thompson</p>
+        <p>Entrepreneur</p>
+        <p class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      </div>
+      <div class="icon"><i class="fa-solid fa-quote-right"></i></div>
+    </div>
+  </div>
+</div>
+<br><br><br>
+    <!---------------------- --------------footer --------------------------------------- -->
+    <footer>
+  <div class="top">
+    <div class="logo1">
+      <h2>EduVerse</h2>
+      <p>Digital Learning Products</p>
+    </div>
+    <div class="subscribe">
+      <input type="email" placeholder="Your Email">
+      <button>Subscribe Now</button>
+    </div>
+    <div class="social">
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-youtube"></i>
+      <i class="fab fa-linkedin-in"></i>
+    </div>
+  </div>
+  <hr>
+
+  <div class="bottom">
+    <div class="column">
+      <h3>Why People Love Us</h3>
+      <p>Providing top quality ebooks, online courses, and digital tools for learners worldwide. Trusted by thousands of satisfied customers.</p>
+      <button class="read-more">Read More</button>
+    </div>
+
+    <div class="column">
+      <h3>Shop Info</h3>
+      <a href="">About Us</a>
+      <a href="">Contact Us</a>
+      <a href="">Privacy Policy</a>
+      <a href="">Terms & Conditions</a>
+      <a href="">Return Policy</a>
+      <a href="">FAQs & Help</a>
+    </div>
+
+    <div class="column">
+      <h3>Account</h3>
+      <a href="">My Account</a>
+      <a href="">Shop Details</a>
+      <a href="">Shopping Cart</a>
+      <a href="">Wishlist</a>
+      <a href="">Order History</a>
+      <a href="">International Orders</a>
+    </div>
+
+    <div class="column">
+      <h3>Contact</h3>
+      <p>Address: 1429 Learning Rd, NY 48247</p>
+      <p>Email: support@eduverse.com</p>
+      <p>Phone: +0123 4567 8910</p>
+      <p>Payment Accepted</p>
+      <div class="payment">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/MasterCard_Logo.svg">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg">
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
